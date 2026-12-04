@@ -1,0 +1,134 @@
+========== HOME DIRECTORY ==========
+total 256
+drwxr-x---+ 41 amanahmed  staff   1312  4 Dec 09:09 .
+drwxr-xr-x   5 root       admin    160  6 Sep 18:40 ..
+drwxr-xr-x@  5 amanahmed  staff    160 25 Sep 12:12 .antigravity-ide
+drwxr-xr-x@  7 amanahmed  staff    224 19 Nov 23:57 .cache
+-r--------   1 amanahmed  staff      7  6 Sep 18:40 .CFUserTextEncoding
+drwx------@  4 amanahmed  staff    128 19 Nov 07:38 .config
+drwx------@ 10 amanahmed  staff    320  1 Dec 16:06 .copilot
+drwxr-xr-x@ 14 amanahmed  staff    448 18 Nov 20:43 .docker
+-rw-r--r--@  1 amanahmed  staff  14340  2 Dec 12:54 .DS_Store
+drwxr-xr-x@  5 amanahmed  staff    160 28 Sep 17:41 .gemini
+-rw-r--r--   1 amanahmed  staff     86 17 Nov 10:25 .gitconfig
+-rw-------   1 amanahmed  staff     20 26 Nov 23:03 .lesshst
+drwxr-xr-x@ 13 amanahmed  staff    416  9 Oct 13:46 .lmstudio
+-rw-r--r--@  1 amanahmed  staff     26  5 Oct 17:55 .lmstudio-home-pointer
+drwxr-xr-x   5 amanahmed  staff    160 19 Nov 07:38 .local
+drwxr-xr-x@  3 amanahmed  staff     96  2 Dec 11:49 .matplotlib
+drwxr-xr-x@  6 amanahmed  staff    192 19 Nov 23:57 .npm
+drwxr-xr-x  34 amanahmed  staff   1088 18 Nov 15:02 .nvm
+drwxr-xr-x   3 amanahmed  staff     96  7 Oct 17:28 .opencode
+drwxr-xr-x@  3 amanahmed  staff     96 28 Sep 17:32 .redhat
+drwxr-xr-x@  4 amanahmed  staff    128 24 Sep 15:31 .streamlit
+drwx------+ 14 amanahmed  staff    448  1 Dec 15:09 .Trash
+drwxr-xr-x@  6 amanahmed  staff    192  5 Oct 16:08 .vscode
+drwxr-xr-x@  3 amanahmed  staff     96  6 Sep 21:25 .vscode-shared
+-rw-r--r--@  1 amanahmed  staff  49256  4 Dec 09:06 .zcompdump
+-rw-r--r--@  1 amanahmed  staff    463 26 Nov 23:33 .zprofile
+-rw-------@  1 amanahmed  staff  31760  2 Dec 20:35 .zsh_history
+drwx------  54 amanahmed  staff   1728  4 Dec 09:05 .zsh_sessions
+-rw-r--r--@  1 amanahmed  staff    710 18 Nov 15:01 .zshrc
+-rw-------   1 amanahmed  staff    128  8 Sep 07:55 .zshrc.save
+drwxr-xr-x   3 amanahmed  staff     96 17 Nov 10:26 cse103_lab
+drwx------+  5 amanahmed  staff    160 26 Nov 23:43 Desktop
+drwxr-xr-x  10 amanahmed  staff    320  4 Dec 09:12 DeveloperPortfolio
+drwx------@ 10 amanahmed  staff    320 30 Nov 12:21 Documents
+drwx------@ 76 amanahmed  staff   2432  2 Dec 11:40 Downloads
+drwx------@ 87 amanahmed  staff   2784 30 Oct 14:22 Library
+drwx------@  5 amanahmed  staff    160  6 Oct 08:25 Movies
+drwx------+  6 amanahmed  staff    192  1 Nov 14:06 Music
+drwx------+  5 amanahmed  staff    160 19 Nov 22:13 Pictures
+drwxr-xr-x@  3 amanahmed  staff     96 26 Nov 23:38 Postman
+drwxr-xr-x+  4 amanahmed  staff    128  6 Sep 18:40 Public
+
+========== RUNNING PROCESSES ==========
+USER               PID  %CPU %MEM      VSZ    RSS   TT  STAT STARTED      TIME COMMAND
+_windowserver      170  15.7  0.7 436238528 118800   ??  Ss   Sun11PM 159:17.78 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer -daemon
+root               139  14.3  0.1 435364752  21328   ??  Ss   Sun11PM   0:51.19 /usr/libexec/opendirectoryd
+amanahmed         8722   0.9  2.6 436558416 439632   ??  S    Tue11AM   8:17.65 /Applications/WhatsApp.app/Contents/MacOS/WhatsApp
+root               138   0.9  0.1 435393792  16688   ??  Ss   Sun11PM   0:00.93 /usr/libexec/xprotectd
+root                98   0.6  0.3 435448960  50528   ??  Ss   Sun11PM   2:47.20 /usr/libexec/logd
+root               164   0.3  0.0 435240464   4240   ??  Ss   Sun11PM   0:23.79 /usr/sbin/notifyd
+amanahmed         1186   0.3  1.3 1949976048 226048   ??  S    Mon09AM   4:11.65 /Applications/Visual Studio Code.app/Contents/MacOS/Code
+root                 1   0.2  0.1 435249616  22784   ??  Ss   Sun11PM   3:01.14 /sbin/launchd
+amanahmed        16736   0.2  3.7 1951583088 624224   ??  S     7:24PM   7:21.53 /Applications/Google Chrome.app/Contents/Frameworks/Google Chrome Framework.framework/Versions/158.0.8127.91/Helpers/Google Chrome Helper (Aperitif Renderer).app/Contents/MacOS/Google Chrome Helper (Aperitif Renderer) --type=renderer --metrics-client-id=acf0d55d-a165-4a14-a8f5-dbae25c3f7a3 --lang=en-GB --num-raster-threads=4 --enable-zero-copy --enable-gpu-memory-buffer-compositor-resources --enable-main-frame-before-activation --renderer-client-id=47 --launch-time-ticks=40941909638 --shared-files --metrics-shmem-handle=1752395122,r,14695163333951669133,13206553892113044906,1572864 --field-trial-handle=1718379636,r,7713791726575980478,9892843082281424234,262144 --variations-seed-version=20261202-010033.697000-production --pseudonymization-salt-handle=1935764596,r,15232761378092913564,5562486457329650732,4 --trace-process-track-uuid=3190709030352838397 --seatbelt-client=141
+
+========== DISK USAGE ==========
+Filesystem        Size    Used   Avail Capacity iused ifree %iused  Mounted on
+/dev/disk3s1s1   460Gi    15Gi   322Gi     5%    459k  3.4G    0%   /
+devfs            200Ki   200Ki     0Bi   100%     692     0  100%   /dev
+/dev/disk3s6     460Gi   3.0Gi   322Gi     1%       3  3.4G    0%   /System/Volumes/VM
+/dev/disk3s2     460Gi    15Gi   322Gi     5%     569  3.4G    0%   /System/Volumes/Preboot
+/dev/disk3s4     460Gi   1.0Gi   322Gi     1%     495  3.4G    0%   /System/Volumes/Update
+/dev/disk1s2     550Mi   6.0Mi   528Mi     2%       1  5.4M    0%   /System/Volumes/xarts
+/dev/disk1s1     550Mi   5.9Mi   528Mi     2%      51  5.4M    0%   /System/Volumes/iSCPreboot
+/dev/disk1s3     550Mi   5.6Mi   528Mi     2%     864  5.4M    0%   /System/Volumes/Hardware
+/dev/disk3s5     460Gi   101Gi   322Gi    24%    818k  3.4G    0%   /System/Volumes/Data
+map auto_home      0Bi     0Bi     0Bi   100%       0     0     -   /System/Volumes/Data/home
+/dev/disk2s1     5.0Gi   1.5Gi   3.5Gi    30%      50   37M    0%   /System/Volumes/Update/SFR/mnt1
+/dev/disk3s1     460Gi    15Gi   322Gi     5%    459k  3.4G    0%   /System/Volumes/Update/mnt1
+
+========== MEMORY INFORMATION ==========
+Mach Virtual Memory Statistics: (page size of 16384 bytes)
+Pages free:                                    70978.
+Pages active:                                 386167.
+Pages inactive:                               315892.
+Pages speculative:                             72006.
+Pages throttled:                                   0.
+Pages wired down:                             140693.
+Pages purgeable:                               23106.
+"Translation faults":                       96415011.
+Pages copy-on-write:                         1775673.
+Pages zero filled:                         134864629.
+Pages reactivated:                           3948474.
+Pages purged:                                 965008.
+File-backed pages:                            307121.
+Anonymous pages:                              466944.
+Pages stored in compressor:                   263786.
+Pages occupied by compressor:                  19655.
+Decompressions:                              2469837.
+Compressions:                                4665510.
+Pageins:                                     2255811.
+Pageouts:                                      23830.
+Swapins:                                       79253.
+Swapouts:                                     186112.
+Pages tagged:                                 108271.
+Pages tagged resident:                         86418.
+Pages tagged compressed:                       21853.
+Pages tag-storage:                             32768.
+Pages tag-storage holding tags:                 3759.
+Pages tag-storage free:                         1588.
+Pages tag-storage non-tag pageable:            27335.
+Pages tag-storage non-tag wired:                  86.
+Bytes of compressed tags:                    3231936.
+Tagged compressions:                          156291.
+Tagged decompressions:                        125028.
+The system has 17179869184 (1048576 pages with a page size of 16384).
+
+Stats: 
+Pages free: 71149 
+Pages purgeable: 23106 
+Pages purged: 965008 
+
+Swap I/O:
+Swapins: 79253 
+Swapouts: 186112 
+
+Page Q counts:
+Pages active: 386176 
+Pages inactive: 315896 
+Pages speculative: 72012 
+Pages throttled: 0 
+Pages wired down: 140693 
+
+Compressor Stats:
+Pages used by compressor: 19655 
+Pages decompressed: 2469837 
+Pages compressed: 4665510 
+
+File I/O:
+Pageins: 2255816 
+Pageouts: 23830 
+
+System-wide memory free percentage: 83%
