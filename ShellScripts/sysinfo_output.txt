@@ -1,0 +1,24 @@
+==========================================
+       SYSTEM INFORMATION REPORT
+==========================================
+Name: Aman
+Roll Number: 2601730026
+Date: Fri Dec  4 09:49:18 IST 2026
+
+---------- CPU INFORMATION ----------
+CPU Model: Apple M5
+CPU Cores: 10
+
+---------- MEMORY INFORMATION ----------
+Total Memory: 16.00 GB
+Used Memory: Approximately 2.88 GB
+
+---------- TOP 3 PROCESSES ----------
+  170  17.9 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer
+16750   4.1 /Applications/Google Chrome.app/Contents/Frameworks/Google Chrome Framework.framework/Versions/158.0.8127.91/Helpers/Google Chrome Helper (Aperitif Renderer).app/Contents/MacOS/Google Chrome Helper (Aperitif Renderer)
+18251   3.9 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mdworker_shared
+18256   1.9 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mdworker_shared
+
+==========================================
+Report generated successfully.
+==========================================
